@@ -1,0 +1,57 @@
+/* Spruce (formwork film), crane yellow, red-oxide primer, plaster. */
+:root {
+  color-scheme: light;
+  --spruce: #12312b;
+  --yellow: #ffc21a;
+  --on-yellow: #12312b;
+
+  --page: #eef2f0;
+  --sheet: #ffffff;
+  --ink: #12312b;
+  --ink-soft: #4d655f;
+  --line: #d3ddd9;
+  --line-strong: #8fa19b;
+  --hover: #e4ebe8;
+  --done: #0a7d5e;
+  --behind: #b3402c;
+  --upcoming: #71857f;
+  --plan: #71857f;
+  --error-bg: #fbe9e5;
+
+  --text: 'Golos Text Variable', system-ui, sans-serif;
+  --display: 'Sofia Sans Condensed Variable', 'Arial Narrow', sans-serif;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #0f211d;
+  --sheet: #17302b;
+  --ink: #e9f1ee;
+  --ink-soft: #a5bab4;
+  --line: #2b473f;
+  --line-strong: #66807a;
+  --hover: #203d36;
+  --done: #35a184;
+  --behind: #e0694f;
+  --upcoming: #8ba19a;
+  --plan: #8ba19a;
+  --error-bg: #432620;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme='system'] {
+    color-scheme: dark;
+    --page: #0f211d;
+    --sheet: #17302b;
+    --ink: #e9f1ee;
+    --ink-soft: #a5bab4;
+    --line: #2b473f;
+    --line-strong: #66807a;
+    --hover: #203d36;
+    --done: #35a184;
+    --behind: #e0694f;
+    --upcoming: #8ba19a;
+    --plan: #8ba19a;
+    --error-bg: #432620;
+  }
+}

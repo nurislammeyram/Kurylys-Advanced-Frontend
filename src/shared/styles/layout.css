@@ -1,0 +1,162 @@
+.top-bar {
+  display: flex;
+  align-items: stretch;
+  gap: 32px;
+  min-height: 56px;
+  padding: 0 24px;
+  background: var(--spruce);
+  color: #fff;
+}
+.top-bar a {
+  text-decoration: none;
+}
+.top-bar nav {
+  display: flex;
+  flex: 1;
+  gap: 4px;
+}
+.top-bar nav a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 12px 0;
+  border-bottom: 3px solid transparent;
+  color: #c3d3ce;
+}
+.top-bar nav a:hover {
+  color: #fff;
+}
+.top-bar nav a.active {
+  border-color: var(--yellow);
+  color: #fff;
+}
+.top-bar :focus-visible {
+  outline-offset: -4px;
+  box-shadow: none;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 700 24px/1 var(--display);
+}
+.brand svg {
+  align-self: flex-start;
+  height: 40px;
+}
+.account {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.account button {
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: #c3d3ce;
+  cursor: pointer;
+}
+.account a:hover,
+.account button:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.badge {
+  min-width: 20px;
+  padding: 0 6px;
+  border-radius: 10px;
+  background: var(--yellow);
+  color: var(--on-yellow);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+}
+
+.page {
+  display: grid;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 24px 56px;
+}
+.page > * {
+  min-width: 0;
+}
+.page-wide {
+  max-width: 1600px;
+}
+.page-medium {
+  max-width: 800px;
+}
+.page-narrow {
+  max-width: 520px;
+}
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+.page-lead {
+  color: var(--ink-soft);
+}
+
+.toasts {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 10;
+  display: grid;
+  gap: 8px;
+  width: min(380px, calc(100vw - 32px));
+}
+.toast {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 8px 12px 16px;
+  border-left: 5px solid var(--yellow);
+  background: var(--spruce);
+  color: #fff;
+  box-shadow: 0 8px 28px rgb(6 24 20 / 0.35);
+  animation: toast-in 0.2s ease-out;
+}
+.toast .button {
+  color: #c3d3ce;
+}
+.toast .button:hover {
+  background: #24483f;
+}
+@keyframes toast-in {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .top-bar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 16px;
+    padding: 0 16px;
+  }
+  .top-bar nav {
+    order: 1;
+    flex-basis: 100%;
+    overflow-x: auto;
+  }
+  .top-bar nav a {
+    min-height: 44px;
+    padding-inline: 8px;
+  }
+  .brand {
+    min-height: 48px;
+  }
+  .page {
+    padding: 20px 16px 48px;
+  }
+}
